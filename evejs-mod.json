@@ -5,16 +5,16 @@
     "name": "廻"
   },
   "category": "玩法",
-  "changelog": "首次市场发布：支持将装配舰船影印为 6 舰轻型、3 舰重型及 1 舰战列级铁骑；提供常规武器／自用／特种三组控制、环绕交战、模板更新与增造、真实电容、配套无人机、指挥脉冲波和注电器。修复中止召回后堡垒无法重启，支持批量堡垒控制。已清理历史测试和缓存，并补充安装、使用及卸载说明。首次使用须安装客户端增量 0.1.3（协议 2），具体环境要求见 README。",
+  "changelog": "新增客户端增量自动安装功能，玩家无需手动安装补丁。新增采矿驳船、采掘者及工业指挥舰影印支持，支持采矿装备与无人机自动采矿。新增影印中队接受远程护盾、装甲及结构维修的功能。更新安装及使用说明。",
   "conflicts": [],
   "delisted": false,
-  "description": "将已装配舰船影印为可操控的铁骑中队：三组按钮分别控制常规武器、自用与特种装备，支持模板更新与增造、智能环绕、堡垒批量控制、真实电容和配套无人机。",
+  "description": "将装配舰船影印为可操控的铁骑中队，支持三组控制、环绕作战、矿船采矿、配套无人机和遥修。单机服首次启动自动安装客户端增量，请先关闭游戏。",
   "displayName": "舰船影印铁骑工坊",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.1.12/ship-fighter-conversion-0.1.12.zip"
+      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.1.13/ship-fighter-conversion-0.1.13.zip"
     }
   ],
   "evejsVersions": [
@@ -26,17 +26,17 @@
   "id": "ship-fighter-conversion",
   "publishedAt": "2026-12-13",
   "readme": [
-    "市场详情中的长篇功能说明来自本目录的 `README.md`。修改本文，提升清单中的版本号，再从启动器的“发布模组”提交更新即可；简短的市场卡片文案则在 `evejs-launcher.mod.json` 的 `description` 字段中修改。启动器重新发布时会重新签名、打包并提交审核，市场收录更新以审核结果为准。"
+    "在 Windows 单机服启用工坊，完全退出游戏后重启主服务，等待主服务启动完成再登录。首次启动会自动安装客户端增量。右键已装配的源舰创建影印模板，把生成的中队装入发射管。按钮 1 控制常规武器或采矿，按钮 2 控制自用装备，按钮 3 控制特种装备。混装常规武器时，采矿改用空闲的按钮 3。"
   ],
   "repo": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion",
   "requiresRestart": true,
-  "sha256": "5843dff1c6da684cd20b13c970d0be41ea255a0ffdfb2127f1ac50f2d7ac8e3f",
-  "sizeBytes": 78641,
+  "sha256": "9a0d8702b96fce03973abfda2c2dd20cf752c9f7bda0e9768b29cc6c6c470167",
+  "sizeBytes": 79364,
   "tags": [
     "铁骑",
     "DIY",
     "装配",
     "自定义"
   ],
-  "version": "0.1.12"
+  "version": "0.1.13"
 }
