@@ -5,7 +5,7 @@
     "name": "廻"
   },
   "category": "玩法",
-  "changelog": "恢复了客户端增量的手动安装入口，若自动安装失败可手动安装",
+  "changelog": "再次修复客户端增量的问题，旧版安装器错误地认为技能表的分组数量必须等于技能总数。部分客户端的技能表不满足这一条件，导致首次安装失败，已在此次更新中修复该问题",
   "conflicts": [],
   "delisted": false,
   "description": "把自己装配好的舰船制作成可操控的铁骑中队，用铁骑 HUD 指挥。影印会记录源舰装配，不消耗源舰。支持三组控制、环绕作战、矿船采矿、配套无人机和遥修。首次启动自动安装客户端增量，请先关闭游戏。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.4/ship-fighter-conversion-0.2.4.zip"
+      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.5/ship-fighter-conversion-0.2.5.zip"
     }
   ],
   "evejsVersions": [
@@ -70,13 +70,13 @@
   ],
   "repo": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion",
   "requiresRestart": true,
-  "sha256": "657c280b6081dfd462528b2552e098ebef13ca52966337b04ffe660f747050e3",
-  "sizeBytes": 99185,
+  "sha256": "5300cc9a20a5badba40ea64b920d61f453b1b2e7b72b17fbe11637af769933ad",
+  "sizeBytes": 99435,
   "tags": [
     "铁骑",
     "DIY",
     "装配",
     "自定义"
   ],
-  "version": "0.2.4"
+  "version": "0.2.5"
 }
